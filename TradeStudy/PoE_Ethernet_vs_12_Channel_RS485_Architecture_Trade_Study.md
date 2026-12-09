@@ -15,64 +15,23 @@ The preferred RS-485 architecture is **not** a single multidrop RS-485 bus: it u
 
 ## 2. Architecture diagrams
 
-These are editable Mermaid source diagrams that GitHub renders as images; they reproduce the architectural visuals from the ChatGPT trade study. They are **not exported raster screenshots** of the chat visualisations.
+The diagrams below are **real SVG image files** stored in `TradeStudy/images/` and displayed inline by GitHub. They reproduce the conversation's architecture blocks and 12-pole layout as scalable drawings. The original chat's UI-generated graphics are not directly exportable as exact pixel-identical files, so these are faithful SVG recreations rather than byte-for-byte copies.
 
 ### A. Present concept — individual PoE/Ethernet pole
 
-```mermaid
-flowchart TB
-    G["Central gateway / Ethernet switch"] -->|12 separate PoE Ethernet cables| P["Each of 12 poles"]
-    subgraph P["Each of 12 poles"]
-      J["RJ45 MagJack"] --> PD["TPS23754 PoE power conversion"]
-      J --> E["W5500 Ethernet"]
-      PD --> REG["3.3 V regulation (current drawing)"]
-      REG --> MCU["ESP32-S3 main controller"]
-      E <-->|SPI| MCU
-      MCU <-->|SPI via LTC4332 differential extenders| S1["Top MMC5983MA"]
-      MCU <-->|SPI via LTC4332 differential extenders| S2["Middle MMC5983MA"]
-      MCU <-->|SPI via LTC4332 differential extenders| S3["Bottom MMC5983MA"]
-    end
-```
+![MfSense current PoE Ethernet design](images/PoE_Ethernet_Architecture.svg)
 
 *Diagram is a functional block view, not a validated schematic netlist. The PoE schematic currently has conflicting `V_IN_50v` and `VIN=5V` indications; actual regulator input and PoE converter output must be resolved before power-up.*
 
 ### B. Proposed — 12 independent RS-485 channels
 
-```mermaid
-flowchart TB
-    C["Central controller / data aggregator / clock synchronisation"]
-    PS["Protected 24 V DC distribution and power backup"] 
-    C -->|RS-485 channel 1| P1["Pole 1: MCU + transceiver + 3 sensors"]
-    C -->|RS-485 channel 2| P2["Pole 2: MCU + transceiver + 3 sensors"]
-    C -->|RS-485 channel 3| P3["Pole 3: MCU + transceiver + 3 sensors"]
-    C -->|RS-485 channel 4| P4["Pole 4: MCU + transceiver + 3 sensors"]
-    C -->|RS-485 channel 5| P5["Pole 5: MCU + transceiver + 3 sensors"]
-    C -->|RS-485 channel 6| P6["Pole 6: MCU + transceiver + 3 sensors"]
-    C -->|RS-485 channel 7| P7["Pole 7: MCU + transceiver + 3 sensors"]
-    C -->|RS-485 channel 8| P8["Pole 8: MCU + transceiver + 3 sensors"]
-    C -->|RS-485 channel 9| P9["Pole 9: MCU + transceiver + 3 sensors"]
-    C -->|RS-485 channel 10| P10["Pole 10: MCU + transceiver + 3 sensors"]
-    C -->|RS-485 channel 11| P11["Pole 11: MCU + transceiver + 3 sensors"]
-    C -->|RS-485 channel 12| P12["Pole 12: MCU + transceiver + 3 sensors"]
-    PS -.->|24 V DC, protected distribution| P1
-    PS -.->|same supply architecture| P12
-```
+![MfSense 12 dedicated RS-485 connections](images/Twelve_Dedicated_RS485_Links.svg)
 
 *Dashed power wires to P1 and P12 are illustrative; all 12 poles receive protected DC power. Every data arrow is its own physical point-to-point connection—not a shared bus.*
 
 ### C. Typical intelligent pole block diagram
 
-```mermaid
-flowchart LR
-    D["24 V DC input"] --> PROT["Fuse / polarity and transient protection"]
-    PROT --> BUCK["Local 3.3 V regulator"]
-    BUCK --> MCU["Low-cost MCU, SPI + UART + DMA"]
-    MCU <-->|short local SPI harness| T["Top MMC5983MA"]
-    MCU <-->|short local SPI harness| M["Middle MMC5983MA"]
-    MCU <-->|short local SPI harness| B["Bottom MMC5983MA"]
-    MCU <-->|UART| PHY["Protected RS-485 transceiver"]
-    PHY <-->|dedicated twisted pair| CENTRAL["Central RS-485 channel"]
-```
+![MfSense local intelligent pole](images/Intelligent_Pole_RS485.svg)
 
 *For one MCU in the middle of the pole, top and bottom sensor harnesses can approach approximately 1 m. Direct SPI at those distances is not guaranteed; validate edge rates, shielding, return conductors, error handling, and noise. Retain differential sensor links if direct SPI fails.*
 
