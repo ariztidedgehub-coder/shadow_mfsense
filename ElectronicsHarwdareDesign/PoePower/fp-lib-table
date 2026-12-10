@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Poe_board") (type "KiCad") (uri "${KIPRJMOD}/Components/Footprint.Pretty") (options "") (descr ""))
+)

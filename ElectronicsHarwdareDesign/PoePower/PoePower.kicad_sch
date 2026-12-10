@@ -1,0 +1,172 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "73ae1e5f-a58e-427e-a37e-81e5c522fc82")
+	(paper "A5")
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 88.9 50.8) (xy 90.805 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47f49069-b631-41ec-948c-8cb44b910368")
+	)
+	(polyline
+		(pts
+			(xy 88.9 60.325) (xy 91.44 60.325)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f90e11e-6875-4872-8c4b-d9b2eb9678ee")
+	)
+	(sheet
+		(at 74.295 45.085)
+		(size 14.605 22.225)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4d3fc4de-6f4f-4567-a633-8fc7fac9b78b")
+		(property "Sheetname" "POE"
+			(at 79.502 56.388 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "POE.kicad_sch"
+			(at 74.295 67.8946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PoePower"
+				(path "/73ae1e5f-a58e-427e-a37e-81e5c522fc82"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 91.44 57.15)
+		(size 19.05 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "58f4f230-bb55-470a-a254-3af5c4d7c1bb")
+		(property "Sheetname" "Voltage Regulator"
+			(at 92.456 61.722 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Voltage Regulator.kicad_sch"
+			(at 91.44 65.3546 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PoePower"
+				(path "/73ae1e5f-a58e-427e-a37e-81e5c522fc82"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 90.805 46.355)
+		(size 13.97 8.255)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6fc14ded-21fb-44f3-bc11-abcdca393679")
+		(property "Sheetname" "Ethernet"
+			(at 94.234 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Ethernet.kicad_sch"
+			(at 90.805 55.1946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PoePower"
+				(path "/73ae1e5f-a58e-427e-a37e-81e5c522fc82"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,178 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5e35dc04-5323-49f7-9425-2e1bd3a2522a")
+	(paper "A4")
+	(title_block
+		(title "ESP32-S3 WROOM 2 Controller")
+		(date "29-10-2026")
+		(rev "1")
+		(company "Ariztid Edge")
+	)
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 165.1 86.995) (xy 171.45 86.995)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dd9ca38-ec06-445e-bf8a-bcb1cafc8995")
+	)
+	(polyline
+		(pts
+			(xy 165.1 74.295) (xy 171.45 74.295)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "943c3aa9-f317-4cbe-9428-11a71dc0fbec")
+	)
+	(sheet
+		(at 127 63.5)
+		(size 38.1 41.91)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "312a33f9-f521-4e43-8d9e-e9bbfdaecda6")
+		(property "Sheetname" "MCU"
+			(at 140.462 85.598 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 3.81 3.81)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Mcu.kicad_sch"
+			(at 127 118.6946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Controller"
+				(path "/5e35dc04-5323-49f7-9425-2e1bd3a2522a"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 171.45 83.185)
+		(size 24.765 8.89)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5a0ea3e9-3cb6-4446-8f62-8e6894b072e4")
+		(property "Sheetname" "USB_C"
+			(at 180.34 88.138 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_c.kicad_sch"
+			(at 171.45 92.6596 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Controller"
+				(path "/5e35dc04-5323-49f7-9425-2e1bd3a2522a"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 171.45 69.85)
+		(size 24.13 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7581b6dd-15ae-47f5-b9fd-f16a5d8a648c")
+		(property "Sheetname" "Temperature_Sensor"
+			(at 174.498 75.438 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Temp-Sensor.kicad_sch"
+			(at 171.45 80.5946 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Controller"
+				(path "/5e35dc04-5323-49f7-9425-2e1bd3a2522a"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
