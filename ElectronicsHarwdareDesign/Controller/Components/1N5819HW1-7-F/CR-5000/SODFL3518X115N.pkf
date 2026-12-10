@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "SODFL3518X115N"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "SODFL3518X115N")
+        (spec "default")
+    )
+)

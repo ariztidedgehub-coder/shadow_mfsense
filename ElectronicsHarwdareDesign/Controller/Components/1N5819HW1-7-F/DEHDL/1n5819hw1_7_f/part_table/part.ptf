@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '1N5819HW1_7_F'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Diodes Incorporated", "1N5819HW1-7-F" (!) = "", "SODFL3518X115N", "Small Outline Diode Flat Lead", "621-1N5819HW1-7-F", "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/1N5819HW1-7-F?qs=60RJRzIpcl9ACQG7Zn63jQ%3D%3D", "1N5819HW1-7-F", "https://www.arrow.com/en/products/1n5819hw1-7-f/diodes-incorporated?utm_currency=USD&region=nac", "1N5819 Schottky Diode 40V 1A SOD123F", "https://www.diodes.com//assets/Datasheets/1N5819HW1.pdf", "1.15 mm"
+END_PART
+
+END.

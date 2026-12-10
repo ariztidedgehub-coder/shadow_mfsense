@@ -1,0 +1,9 @@
+Manufacturer=Diodes Incorporated
+PartNumber=1N5819HW1-7-F
+PartCategory=Schottky Diode
+PackageCategory=Small Outline Diode Flat Lead
+PinCount=2
+Version=5.1
+Released=2018-08-24 07:01:42
+Downloaded=2026-12-07 10:57:36
+3D=Y

@@ -1,0 +1,39 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "330374/2/2.50/2/2/1"
+.Creator "SamacSys ECAD Model 1N5819HW1-7-F"
+.Number "1N5819HW1-7-F"
+	..Name "1N5819HW1-7-F"
+		...Default
+	..Label "1N5819HW1-7-F"
+		...Default
+	..Desc "1N5819 Schottky Diode 40V 1A SOD123F"
+	..RefPrefix "D"
+	..TopCell "SODFL3518X115N"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"Diodes Incorporated",	"Text"
+	..Prop "Manufacturer_Part_Number",	"1N5819HW1-7-F",	"Text"
+	..Prop "Mouser Part Number",	"621-1N5819HW1-7-F",	"Text"
+	..Prop "Mouser Price/Stock",	"https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/1N5819HW1-7-F?qs=60RJRzIpcl9ACQG7Zn63jQ%3D%3D",	"Text"
+	..Prop "Arrow Part Number",	"1N5819HW1-7-F",	"Text"
+	..Prop "Arrow Price/Stock",	"https://www.arrow.com/en/products/1n5819hw1-7-f/diodes-incorporated?utm_currency=USD&region=nac",	"Text"
+	..Prop "Description",	"1N5819 Schottky Diode 40V 1A SOD123F",	"Text"
+	..Prop "Datasheet Link",	"https://www.diodes.com//assets/Datasheets/1N5819HW1.pdf",	"Text"
+	..Prop "Height",	"1.15",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+	..Symbol	"SamacSys:1N5819HW1-7-F"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"K"
+			....PinName	"A"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"
